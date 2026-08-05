@@ -2,3 +2,5 @@ Git Rebase Lab
 Version 2 Released
 Payment Feature
 Security Patch by Ali
+Payment Bug Fixed
+
